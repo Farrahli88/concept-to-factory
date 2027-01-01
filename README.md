@@ -1,4 +1,6 @@
-# 商家产品设计工具 · Concept to Factory
+# 工图AI · Concept to Factory
+
+🌐 官网：https://aichuchanpin.com （免费体验 3 次）
 
 > 从一个产品想法，到一套能交给工厂沟通打样的设计方案与图纸，再到询价、打样、验收、量产跟单和质检出货的完整流水线。
 
@@ -23,7 +25,7 @@
 - 尺寸与公差标注、关键尺寸
 - 部件编号与 BOM（材质、规格、表面处理）
 - 技术要求与标题栏
-- 导出格式：PNG / SVG / BOM CSV / 打样需求单
+- 导出格式：DXF（AutoCAD/中望CAD，1:1 毫米）/ PNG / SVG / BOM CSV / 打样需求单
 
 ### 七阶段流水线
 每个产品有自己的进度页，详见 [docs/pipeline.md](docs/pipeline.md)：
